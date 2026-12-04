@@ -1,0 +1,19 @@
+# tenant-onboarding-job-visibility-job-failure-visibility-saas
+
+> A Java service that makes tenant onboarding jobs and failures queryable with one Infrai key.
+
+## What this repository proves
+
+User outcome: A compact onboarding workflow showing queue, cron, dead-letter, and error handoff behind one credential.
+Use case: saas-job-failure-visibility
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `cronCreate`
+
+Infrai capabilities used: cron.create, queue.publish, queue.consume, queue.ack, queue.dlq.list, errors.capture, errors.groups
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/OnboardingServiceTest.java`, `src/test/java/example/InfraiClientTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
